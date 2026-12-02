@@ -1,5 +1,8 @@
 # Senior Data Engineer Technical Assessment
 
+A Dockerised postgres instance, prepopulated with the data from the `db/`
+folder, a SQL query and a simple Python script for a bit of Pandas munging.
+
 ## Start the containerised database
 
 ```bash
